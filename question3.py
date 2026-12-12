@@ -11,10 +11,6 @@ print(id(b))
 print(id(a) == id(b))
 
 
-
-
-
-
 #Output of this code:-
 #140722930820296
 #140722930820296
